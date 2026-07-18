@@ -1,0 +1,14 @@
+CLIENTE;Camila Soto;17354677-1;Los Alerces;Puerto Montt;camisoto@gmail.com;987654321
+CLIENTE;Juan Pérez;20654347-k;Las Rosas;Puerto Varas;juan@gmail.com;912345678
+
+GUIA;Pedro Soto;11111111-1;San Pedro;Puerto Varas;Turismo Aventura
+
+OPERADOR;Luis Díaz;22222222-2;Los Robles;Llanquihue;Minibús
+
+PROVEEDOR;Hotel Lago Azul;33333333-3;Costanera;Frutillar;Frutillar
+
+PRODUCTO;Ruta del Salmón;Tour gastronómico;25000
+PRODUCTO;Paseo Lago Llanquihue;Paseo lacustre;18000
+
+ORDEN;17354677-1;Ruta del Salmón;1234-5678-9012-3456;Banco de Chile;Débito
+ORDEN;20654347-k;Paseo Lago LLanquihue;7865-6547-2323-7609;Santander;Crédito
